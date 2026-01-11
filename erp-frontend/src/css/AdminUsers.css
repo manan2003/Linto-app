@@ -1,0 +1,155 @@
+/* =====================================================
+   PAGE
+===================================================== */
+
+.users-page {
+  padding: 24px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* =====================================================
+   TABLE (DESKTOP)
+===================================================== */
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.users-table th {
+  background: #f0f2f5;
+  padding: 12px;
+  text-align: left;
+}
+
+.users-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eef0f3;
+}
+
+.users-table tr:hover {
+  background: #f7f9fc;
+}
+
+.actions button {
+  margin-right: 6px;
+}
+
+/* =====================================================
+   STATUS BADGES
+===================================================== */
+
+.user-status {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.user-status.pending {
+  background: #fff7ed;
+  color: #f59e0b;
+}
+
+.user-status.approved {
+  background: #ecfdf5;
+  color: #16a34a;
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+button {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+button.approve {
+  background: #16a34a;
+  color: white;
+}
+
+button.reject {
+  background: #dc2626;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* =====================================================
+   MOBILE CARDS
+===================================================== */
+
+.desktop-only {
+  display: block;
+}
+
+.mobile-only {
+  display: none;
+}
+
+@media (max-width: 768px) {
+
+  .desktop-only {
+    display: none;
+  }
+
+  .mobile-only {
+    display: block;
+  }
+
+  .user-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  }
+
+  .user-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+
+  .user-info {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+  }
+
+  .user-actions {
+    display: flex;
+    gap: 8px;
+  }
+
+  .user-actions button {
+    flex: 1;
+    padding: 10px;
+  }
+}
+
+
+.clickable-row {
+  cursor: pointer;
+}
+
+.clickable-row:hover {
+  background: #f7f9fc;
+}
+
+.user-card.clickable {
+  cursor: pointer;
+}

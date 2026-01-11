@@ -1,0 +1,192 @@
+/* ---------- Container ---------- */
+.order-container {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  padding: 28px 32px;
+  border-radius: 16px;
+  color: #e5e7eb;
+  width: 100%;
+  max-width: none;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* ---------- Header ---------- */
+.order-container h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+/* ---------- Context text ---------- */
+.order-context {
+  font-size: 15px;
+  color: #cbd5f5;
+  margin-bottom: 16px;
+}
+
+/* ---------- Retailer selector ---------- */
+.retailer-select {
+  max-width: 260px;
+  margin-bottom: 8px;
+}
+
+.retailer-select select {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+/* ---------- Selected retailer text ---------- */
+.selected-retailer {
+  font-size: 14px;
+  color: #e5e7eb;
+  margin-bottom: 12px;
+}
+
+/* ---------- Add item button ---------- */
+.add-btn {
+  align-self: flex-start;
+  background: #2563eb;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.add-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ---------- Order rows ---------- */
+.order-row {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr 1fr 1fr auto;
+  gap: 10px;
+  margin-top: 14px;
+  align-items: center;
+}
+
+.order-row select,
+.order-row input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.unit {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.price {
+  font-weight: 600;
+}
+
+/* ---------- Remove ---------- */
+.remove-btn {
+  background: #7f1d1d;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background: #991b1b;
+}
+
+/* ---------- Footer ---------- */
+.order-footer {
+  margin-top: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-footer h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ---------- Submit ---------- */
+.submit-btn {
+  background: #16a34a;
+  color: white;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: #15803d;
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button svg {
+  margin-right: 6px;
+}
+
+.info-text {
+  background: #1e293b;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #cbd5f5;
+  margin-bottom: 16px;
+} 
+/* ---------- Tablet ---------- */
+@media (max-width: 1024px) {
+  .order-row {
+    grid-template-columns: 2fr 1fr 1fr auto;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+  .order-container {
+    padding: 18px;
+    border-radius: 14px;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+
+  .order-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 12px;
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+  }
+
+  .remove-btn {
+    width: 100%;
+  }
+
+  .order-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  .submit-btn {
+    width: 100%;
+  }
+}

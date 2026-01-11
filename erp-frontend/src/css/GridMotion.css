@@ -1,0 +1,185 @@
+/* ---------------------------
+   BASE (DESKTOP)
+----------------------------*/
+.noscroll {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.intro {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.intro::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: 250px;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.gridMotion-container {
+  gap: 1rem;
+  flex: none;
+  position: relative;
+  width: 100vw;  /* Further reduced from 120vw */
+  height: 100vh;  /* Further reduced from 120vh */
+  display: grid;
+  grid-template-rows: repeat(4, 1fr);
+  transform: rotate(-15deg);
+  transform-origin: center center;
+  z-index: 2;
+}
+
+.row {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(20, 1fr);
+  will-change: transform, filter;
+}
+
+.row__item {
+  position: relative;
+}
+
+.row__item-inner {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #ffffff !important;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111;
+  font-size: 1.2rem;
+  padding: 8px;
+  box-shadow: 0px 4px 18px rgba(0,0,0,0.12);
+  aspect-ratio: 1;  /* Keeps boxes square */
+}
+
+.row__item-img {
+  width: 100%;
+  height: 100%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  filter: brightness(1) contrast(1.1);
+}
+
+.row__item-content {
+  padding: 1rem;
+  text-align: center;
+  z-index: 1;
+}
+
+.fullview {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.fullview .row__item-inner {
+  border-radius: 0px;
+}
+
+/* ============================================================
+   📱 MOBILE RESPONSIVENESS — Optimized for 1024px / 768px / 480px
+============================================================*/
+
+/* ---------- */
+/* TABLET     */
+/* ---------- */
+@media (max-width: 1024px) {
+  .gridMotion-container {
+    width: 130vw;  /* Scaled down proportionally from 160vw */
+    height: 130vh;  /* Scaled down proportionally from 160vh */
+    transform: rotate(-10deg);
+    gap: 0.8rem;
+  }
+
+  .row {
+    gap: 0.8rem;
+  }
+
+  .row__item-inner {
+    border-radius: 12px;
+  }
+}
+
+/* ---------- */
+/* MOBILE LARGE */
+/* ---------- */
+@media (max-width: 768px) {
+  .gridMotion-container {
+    width: 150vw;  /* Scaled down proportionally from 176vw */
+    height: 150vh;  /* Scaled down proportionally from 176vh */
+    transform: rotate(-8deg);
+    gap: 0.6rem;
+  }
+
+  .row {
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.6rem;
+  }
+
+  .row__item-inner {
+    padding: 6px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+  }
+
+  .row__item-img {
+    filter: brightness(1.05) contrast(1.15);
+  }
+}
+
+/* ---------- */
+/* MOBILE SMALL */
+/* ---------- */
+@media (max-width: 480px) {
+  .gridMotion-container {
+    width: 170vw;  /* Scaled down proportionally from 200vw */
+    height: 170vh;  /* Scaled down proportionally from 200vh */
+    transform: rotate(-5deg);
+    gap: 0.45rem;
+  }
+
+  .row {
+    gap: 0.45rem;
+  }
+
+  .row__item-inner {
+    padding: 4px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+  }
+
+  .row__item-img {
+    background-size: 80%; /* smaller logos on tiny screens */
+  }
+}
+
+/* Prevent background from covering UI */
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}

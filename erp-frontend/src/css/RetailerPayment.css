@@ -1,0 +1,106 @@
+.retailer-orders-page {
+  padding: 24px;
+}
+
+/* TABLE */
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.orders-table th {
+  background: #f0f2f5;
+  padding: 12px;
+  text-align: left;
+}
+
+.orders-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eef0f3;
+}
+
+/* PAYMENT STATUS */
+
+.payment-status {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.payment-status.paid {
+  background: #ecfdf5;
+  color: #16a34a;
+}
+
+.payment-status.pending {
+  background: #fff7ed;
+  color: #f59e0b;
+}
+
+.payment-status.unpaid {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+/* BUTTON */
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* MOBILE */
+
+.desktop-only {
+  display: block;
+}
+
+.mobile-only {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .desktop-only {
+    display: none;
+  }
+
+  .mobile-only {
+    display: block;
+  }
+
+  .order-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  }
+
+  .order-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+
+  .order-info {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+  }
+
+  .order-card button {
+    width: 100%;
+    padding: 10px;
+  }
+}

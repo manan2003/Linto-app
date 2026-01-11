@@ -1,0 +1,14 @@
+TODO.txt
+
+1. Check for validations in signup form - tick 
+2. Check for validations in onboarding form - tick
+3. Connect the login page - tick
+4. See for persistent login -- testing Manan 
+5. Forget password go back to login page - TICK 
+6. No Google Oauth signup must be sent for password reset - Going 
+7. Disable the update password button and change to login button 
+as the password is updated 
+8. make Changes in the dashboards and check for db updates
+9. When a user makes a account using google and it fails then 
+he try to make a account using email and it is success full but 
+he cannot login using the mail and new user is not created 

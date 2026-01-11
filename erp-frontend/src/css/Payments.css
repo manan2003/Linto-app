@@ -1,0 +1,162 @@
+.payment-form,
+.payments-page {
+  max-width: 500px;
+  margin: auto;
+  padding: 24px;
+}
+
+.payment-form input,
+.payment-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.payment-form button {
+  background: #2563eb;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.payment-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.payment-card .approve {
+  background: #16a34a;
+  color: white;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.verified {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+
+/* ===========================
+   DESKTOP TABLE
+=========================== */
+
+.payments-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.payments-table th {
+  background: #f0f2f5;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.payments-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eef0f3;
+}
+
+.payments-table tr:hover {
+  background: #f7f9fc;
+}
+
+/* CLICKABLE LINK */
+
+.link {
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* PAYMENT STATUS */
+
+.payment-status {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.payment-status.pending {
+  background: #fff7ed;
+  color: #f59e0b;
+}
+
+.payment-status.verified {
+  background: #ecfdf5;
+  color: #16a34a;
+}
+
+/* BUTTONS */
+
+.approve {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.approve:hover {
+  background: #15803d;
+}
+
+.approve.full {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* MOBILE */
+
+.desktop-only {
+  display: block;
+}
+
+.mobile-only {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .desktop-only {
+    display: none;
+  }
+
+  .mobile-only {
+    display: block;
+  }
+
+  .payment-card {
+    background: #fff;
+    padding: 16px;
+    border-radius: 14px;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  }
+
+  .payment-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+
+  .payment-info {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}

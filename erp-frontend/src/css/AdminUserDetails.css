@@ -1,0 +1,142 @@
+/* =====================================================
+   CONTAINER
+===================================================== */
+
+.user-details-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.loading-text {
+  text-align: center;
+  padding: 40px;
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.user-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.user-header p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+.user-status {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.user-status.pending {
+  background: #fff7ed;
+  color: #f59e0b;
+}
+
+.user-status.approved {
+  background: #ecfdf5;
+  color: #16a34a;
+}
+
+/* =====================================================
+   DETAILS GRID
+===================================================== */
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.detail-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.detail-card label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+}
+
+.detail-card p {
+  margin-top: 6px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* =====================================================
+   ACTIONS
+===================================================== */
+
+.actions-card {
+  background: #fff;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.actions-card h3 {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.actions-card button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.actions-card .approve {
+  background: #16a34a;
+  color: white;
+}
+
+.actions-card .reject {
+  background: #dc2626;
+  color: white;
+}
+
+.actions-card .back {
+  background: #2563eb;
+  color: white;
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+  .user-details-container {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,578 @@
+/* ===========================
+   ROOT STYLES
+=========================== */
+.dashboard-container {
+  padding: 32px;
+  background: #f3f5f9;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+  color: #1e1e1e;
+  
+  /* IMPORTANT FIXES: */
+  width: 100%;        /* Changed from 100vw to 100% */
+  max-width: 100%;    /* Ensures it never overflows parent */
+  box-sizing: border-box; /* Ensures padding is included in width */
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* ===========================
+   KPI CARDS
+=========================== */
+
+.kpi-row {
+  display: flex;
+  gap: 22px;
+  margin-bottom: 30px;
+  flex-wrap: wrap; 
+}
+
+.kpi-card {
+  flex: 1;
+  background: #fff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  transition: 0.2s ease;
+  min-width: 200px; 
+}
+
+.kpi-card:hover {
+  transform: translateY(-4px);
+}
+
+.kpi-card h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+  opacity: 0.7;
+  margin-top: 0;
+}
+
+.kpi-card p {
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0;
+  color: #1e1e1e;
+}
+
+/* ===========================
+   CHART CARDS
+=========================== */
+
+.charts-row {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 35px;
+  flex-wrap: wrap; 
+}
+
+.chart-card {
+  background: #fff;
+  padding: 20px;
+  flex: 1;
+  border-radius: 14px;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  min-height: 260px;
+  overflow: hidden; 
+  min-width: 300px; 
+  width: 100%; /* Responsive width */
+}
+
+.chart-card h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  margin-top: 0;
+}
+
+.chart-card canvas {
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+/* PIE CHART WRAPPER */
+.pie-chart-container {
+  height: 300px;
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+/* ===========================
+   SECTIONS
+=========================== */
+
+.section-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  margin-bottom: 28px;
+  overflow: hidden; 
+}
+
+.section-card h3 {
+  font-size: 19px;
+  margin-bottom: 18px;
+  margin-top: 0;
+}
+
+/* ===========================
+   CURRENT ORDER BOX
+=========================== */
+
+.current-order-box {
+  border-left: 5px solid #4A90E2;
+  background: #f7faff;
+  padding: 18px 20px;
+  border-radius: 10px;
+  line-height: 1.6;
+}
+
+.current-order-box p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+/* ===========================
+   RECENT ORDERS TABLE
+=========================== */
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto; 
+  -webkit-overflow-scrolling: touch; 
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 15px;
+  white-space: nowrap; 
+}
+
+.orders-table th {
+  background: #f0f2f5;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.orders-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eef0f3;
+}
+
+.orders-table tr:hover {
+  background: #f7f9fc;
+}
+
+/* ===========================
+   STOCK SUGGESTIONS
+=========================== */
+
+.stock-list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.stock-list li {
+  padding: 10px 0;
+  font-size: 15px;
+  border-bottom: 1px solid #efefef;
+}
+
+.stock-list li:last-child {
+  border-bottom: none;
+}
+
+/* ===========================
+   RESPONSIVE (TABLET)
+=========================== */
+
+@media (max-width: 1024px) {
+  .charts-row,
+  .kpi-row {
+    flex-direction: column;
+  }
+  
+  .chart-card {
+    width: 100%;
+    min-width: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 20px;
+  }
+}
+
+/* ===========================
+   MOBILE PHONE OPTIMIZATIONS
+   (Applies ONLY to screens < 600px)
+=========================== */
+
+@media (max-width: 600px) {
+
+  /* 1. Maximize Screen Real Estate */
+  .dashboard-container {
+    padding: 12px; /* Small padding */
+    width: 100%;   /* Ensure it fits */
+    overflow-x: hidden;
+  }
+
+  .page-title {
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+
+  /* 2. Stacked KPI Cards */
+  .kpi-row {
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-direction: column; 
+  }
+
+  .kpi-card {
+    padding: 16px;
+    min-width: 100%; 
+    min-height: auto;
+    width: 100%;
+  }
+
+  .kpi-card p {
+    font-size: 24px;
+  }
+
+  /* 3. Compact Chart Cards */
+  .charts-row {
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-direction: column;
+  }
+
+  .chart-card {
+    min-height: auto; 
+    padding: 15px;
+    width: 100%;
+    min-width: 0; 
+  }
+
+  /* --- PIE CHART SPECIFIC FIX --- */
+  .pie-chart-container {
+    height: 220px;        
+    max-width: 100%;     
+    margin: 0 auto;       
+    width: 100%;
+  }
+  
+  /* 4. Table Adjustments */
+  .orders-table th, 
+  .orders-table td {
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+  
+  .section-card {
+      padding: 15px;
+  }
+}
+
+.stock-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.stock-table th,
+.stock-table td {
+  padding: 10px;
+  border-bottom: 1px solid #1e293b;
+  text-align: left;
+}
+
+.stock-table th {
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.stock-table tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.stock-table td:last-child {
+  text-align: right;
+}
+
+/* ===========================
+   ADMIN DASHBOARD ENHANCEMENTS
+   (Non-breaking additions)
+=========================== */
+
+/* ----- KPI INTERACTION ----- */
+.kpi-card.clickable {
+  cursor: pointer;
+  position: relative;
+}
+
+.kpi-card.clickable::after {
+  content: "→";
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  font-size: 18px;
+  opacity: 0.3;
+  transition: 0.2s ease;
+}
+
+.kpi-card.clickable:hover::after {
+  opacity: 0.6;
+  transform: translateX(4px);
+}
+
+/* Pending / Warning emphasis */
+.kpi-card.warning {
+  border-left: 5px solid #f59e0b;
+  background: #fffaf0;
+}
+
+.kpi-card.danger {
+  border-left: 5px solid #ef4444;
+  background: #fff5f5;
+}
+
+/* ----- ADMIN SECTION TITLE ----- */
+.admin-section-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ----- RECENT ORDERS (ADMIN) ----- */
+.admin-recent-orders {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.admin-recent-row {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #eef0f3;
+  font-size: 14px;
+}
+
+.admin-recent-row:last-child {
+  border-bottom: none;
+}
+
+.admin-recent-row .status {
+  font-weight: 600;
+  text-transform: capitalize;
+  color: #f59e0b;
+}
+
+.admin-recent-row button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.admin-recent-row button:hover {
+  background: #357abd;
+}
+
+/* ----- EMPTY STATE ----- */
+.admin-empty {
+  text-align: center;
+  padding: 30px;
+  font-size: 15px;
+  color: #6b7280;
+}
+
+/* ===========================
+   ADMIN DASHBOARD – MOBILE
+=========================== */
+
+@media (max-width: 600px) {
+
+  .admin-recent-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    font-size: 13px;
+  }
+
+  .admin-recent-row button {
+    width: 100%;
+    margin-top: 6px;
+  }
+
+  .kpi-card.clickable::after {
+    display: none; /* remove arrow clutter on mobile */
+  }
+}
+
+/* =====================================================
+   ADMIN DASHBOARD – MOBILE RESPONSIVE
+   (For AdminDashboard.jsx structure)
+===================================================== */
+
+@media (max-width: 768px) {
+
+  /* ---------- Dashboard Wrapper ---------- */
+  .admin-dashboard {
+    width: 100%;
+  }
+
+  /* ---------- KPI GRID ---------- */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  .kpi-card {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .kpi-card span {
+    font-size: 13px;
+  }
+
+  .kpi-card h2 {
+    font-size: 22px;
+    margin-top: 6px;
+  }
+
+  /* Remove arrow indicator on mobile */
+  .kpi-card.clickable::after {
+    display: none;
+  }
+
+  /* ---------- SECTION ---------- */
+  .section h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  /* ---------- RECENT ORDERS TABLE ---------- */
+  .admin-recent-header {
+    display: none; /* hide header on mobile */
+  }
+
+  .admin-recent-orders {
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .admin-recent-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .admin-recent-row:not(:last-child) {
+    border-bottom: 1px solid #eef0f3;
+  }
+
+  .admin-recent-row .order-id {
+    font-weight: 600;
+  }
+
+  .admin-recent-row .status {
+    width: fit-content;
+    padding: 5px 12px;
+    font-size: 13px;
+    border-radius: 999px;
+  }
+
+  .admin-recent-row button {
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px;
+    font-size: 14px;
+  }
+}
+
+/* =====================================================
+   EXTRA SMALL DEVICES (<480px)
+===================================================== */
+
+@media (max-width: 480px) {
+
+  .kpi-card h2 {
+    font-size: 20px;
+  }
+
+  .admin-recent-row {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .admin-recent-row button {
+    padding: 12px;
+  }
+}
+
+/* =====================================================
+   ADMIN RECENT ORDERS – HEADER ALIGNMENT FIX
+   (ADD ONLY – DOES NOT OVERRIDE EXISTING LOGIC)
+===================================================== */
+
+/* Header must match row grid exactly */
+.admin-recent-header {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr auto;
+  align-items: center;
+  padding: 14px 20px;
+  background: #f0f2f5;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Ensure header spans behave like cells */
+.admin-recent-header span {
+  white-space: nowrap;
+}
+
+/* Desktop row hover clarity */
+.admin-recent-row:hover {
+  background: #f7f9fc;
+}
+
+/* Status pill consistency */
+.admin-recent-row .status.pending {
+  background: #fff7ed;
+  color: #f59e0b;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  width: fit-content;
+}
